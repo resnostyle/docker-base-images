@@ -1,4 +1,4 @@
-FROM centos:7
+FROM centos:8
 Maintainer Bryan Pearson <bwp.pearson@gmail.com>
 
 RUN rpm --import http://dl.fedoraproject.org/pub/epel/RPM-GPG-KEY-EPEL-7 && \
